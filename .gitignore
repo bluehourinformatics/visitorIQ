@@ -1,0 +1,91 @@
+# ========================
+# Environment & Secrets
+# ========================
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!backend/.env.example
+!frontend/.env.example
+
+# ========================
+# Python (Backend)
+# ========================
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/**/*$py.class
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/*.egg
+backend/*.egg-info/
+backend/dist/
+backend/build/
+backend/.python-version
+
+# ========================
+# Virtual Environments (Backend)
+# ========================
+backend/venv/
+backend/.venv/
+backend/env/
+backend/ENV/
+
+# ========================
+# Alembic (Backend)
+# ========================
+backend/alembic/versions/__pycache__/
+
+# ========================
+# Node / npm (Frontend)
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+frontend/.nuxt/
+frontend/.cache/
+frontend/*.local
+
+# ========================
+# IDE & Editors
+# ========================
+backend/.idea/
+frontend/.idea/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Testing & Coverage
+# ========================
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.tox/
+backend/coverage.xml
+frontend/coverage/
+
+# ========================
+# Logs
+# ========================
+*.log
+backend/logs/
+frontend/logs/
+
+# ========================
+# Misc
+# ========================
+*.bak
+*.tmp
